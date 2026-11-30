@@ -2,6 +2,10 @@
 
 An Excel practice project demonstrating data cleaning, formulas, lookups, PivotTables, and a sales dashboard.
 
+## Dashboard Preview
+
+![Sales Performance Dashboard](Sales_Performance_Dashboard.png)
+
 ## Workbook Contents
 - Raw Data and CSV Import Work Area
 - Text Functions and Lookup Tables
